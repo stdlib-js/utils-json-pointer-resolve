@@ -41,7 +41,7 @@
     "@stdlib/assert-is-array": "^0.2.3",
     "@stdlib/assert-is-plain-object": "^0.2.3",
     "@stdlib/string-format": "^0.2.3",
-    "@stdlib/utils-json-pointer-base-assert-is-safe-token": "github:stdlib-js/utils-json-pointer-base-assert-is-safe-token#main",
+    "@stdlib/utils-json-pointer-base-assert-is-array-of-safe-tokens": "github:stdlib-js/utils-json-pointer-base-assert-is-array-of-safe-tokens#main",
     "@stdlib/utils-json-pointer-base-resolve-token": "github:stdlib-js/utils-json-pointer-base-resolve-token#main",
     "@stdlib/utils-json-pointer-parse": "github:stdlib-js/utils-json-pointer-parse#main",
     "@stdlib/error-tools-fmtprodmsg": "^0.2.3"
